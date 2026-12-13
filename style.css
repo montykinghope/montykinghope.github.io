@@ -203,3 +203,4 @@ footer.site{border-top:1px solid var(--rule);margin-top:4.5rem;padding:2.5rem 0 
   .srclist li{grid-template-columns:minmax(0,1fr) 2.5rem}
   .sbar{display:none}
 }
+@media (max-width:620px){.kicker.right{display:none}.topstrip{font-size:.7rem}}
