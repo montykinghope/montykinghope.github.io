@@ -12,197 +12,413 @@
 <meta property="og:url" content="https://montykinghope.github.io/">
 <meta name="referrer" content="no-referrer-when-downgrade">
 <link rel="stylesheet" href="/style.css">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "AI Field Notes", "url": "https://montykinghope.github.io/", "description": "A curated reading list of artificial intelligence news, research and policy, maintained by Monty King-Hope.", "author": {"@type": "Person", "name": "Monty King-Hope", "url": "https://montykinghope.github.io/about.html"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "AI Field Notes", "url": "https://montykinghope.github.io/", "description": "A curated reading list of AI news, research and policy, maintained by Monty King-Hope.", "author": {"@type": "Person", "name": "Monty King-Hope", "url": "https://montykinghope.github.io/about.html"}}</script>
 </head>
 <body>
 <header class="site">
-  <div class="wrap mast">
-    <div>
-      <p class="brand"><a href="/">AI Field Notes</a></p>
-      <p class="curator">Curated by Monty King-Hope</p>
+  <div class="topstrip">
+    <div class="wrap row">
+      <p class="kicker">Independent AI reading list &middot; updated 13 December 2026</p>
+      <p class="kicker right">Curated by Monty King-Hope</p>
     </div>
-    <nav><a href="/" aria-current="page">Feed</a><a href="/about.html">About</a></nav>
   </div>
+  <div class="brandbar">
+    <div class="wrap row">
+      <p class="brand"><a href="/">AI Field Notes</a></p>
+      <div class="tools">
+        <label class="search" for="q">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><line x1="16.5" y1="16.5" x2="22" y2="22"/></svg>
+          <input id="q" type="search" placeholder="Search headlines" autocomplete="off">
+        </label>
+        <button class="burger" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </div>
+  <nav class="mainnav" aria-label="Sections">
+    <div class="wrap">
+      <ul class="navlist">
+        <li><a href="/" class="cur">Latest</a></li>
+        <li class="has-menu">
+          <button class="navbtn" aria-expanded="false">Topics <svg class="caret" viewBox="0 0 10 6" aria-hidden="true"><path d="M1 1l4 4 4-4"/></svg></button>
+          <ul class="menu"><li><a href="/topics/models.html"><span>Models & Research</span></a></li><li><a href="/topics/industry.html"><span>Industry</span></a></li><li><a href="/topics/engineering.html"><span>Engineering</span></a></li><li><a href="/topics/policy.html"><span>Policy & Regulation</span></a></li><li><a href="/topics/safety.html"><span>Safety & Security</span></a></li><li><a href="/topics/science.html"><span>Science & Health</span></a></li></ul>
+        </li>
+        <li class="has-menu">
+          <button class="navbtn" aria-expanded="false">Archive <svg class="caret" viewBox="0 0 10 6" aria-hidden="true"><path d="M1 1l4 4 4-4"/></svg></button>
+          <ul class="menu"><li><a href="/archive.html#2026-12"><span>December 2026</span></a></li><li><a href="/archive.html#2026-11"><span>November 2026</span></a></li><li><a href="/archive.html#2026-10"><span>October 2026</span></a></li><li><a href="/archive.html#2026-09"><span>September 2026</span></a></li><li><a href="/archive.html#2026-05"><span>May 2026</span></a></li><li><a href="/archive.html#2026-01"><span>January 2026</span></a></li><li class="sep"><a href="/archive.html"><span>Full archive</span></a></li></ul>
+        </li>
+        <li><a href="/sources.html">Sources</a></li>
+        <li><a href="/about.html">About</a></li>
+        <li class="soon"><span>Newsletter <em>Soon</em></span></li>
+        <li class="soon"><span>Weekly Digest <em>Soon</em></span></li>
+      </ul>
+    </div>
+  </nav>
 </header>
-<main class="wrap">
-  <section class="intro">
-    <h1>What I'm reading on AI</h1>
-    <p>A running list of the AI research, industry and policy coverage I think is worth the time, updated as I come across it. Everything links straight to the original publication, so I'm not hosting or rewriting anyone's work.</p>
-  </section>
-  <div class="filters"><button class="chip on" data-f="all">All</button><button class="chip" data-f="Models">Models & Research</button><button class="chip" data-f="Industry">Industry</button><button class="chip" data-f="Engineering">Engineering</button><button class="chip" data-f="Policy">Policy</button><button class="chip" data-f="Safety">Safety & Security</button><button class="chip" data-f="Science">Science & Health</button></div>
-  <div class="grid">
-    <article class="card" data-cat="Models">
-      <a class="hit" href="https://openai.com/index/introducing-gpt-6-3-astra/" target="_blank" rel="noopener nofollow">
-        <div class="thumb"><img src="https://cdn.openai.com/mdx-assets/53ee3208-92f2-4220-bf6a-045fcc4ed950/d04bac52-f7d9-4cdb-8046-d4de651ee1ea.318c52cd.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.thumb').classList.add('fallback');this.remove()"><span class="fb">O</span></div>
-        <div class="body">
-          <p class="src">OpenAI</p>
-          <h2>Introducing GPT‑6.3 Astra</h2>
-          <p class="when"><time datetime="2026-12-11">11 Dec 2026</time></p>
+
+<main>
+  <div class="wrap">
+    <section class="hero">
+      <div class="herolead">
+      <article class="card lead" data-cat="Policy" data-title="ai security institute publishes best practice guidelines in bid to create a ‘shared vision of ai safety’" data-src="it pro">
+        <a class="hit" href="https://www.itpro.com/business/policy-legislation/ai-security-institute-publishes-best-practice-guidelines-in-bid-to-create-a-shared-vision-of-ai-safety" target="_blank" rel="noopener nofollow">
+          <div class="thumb wide"><img src="https://cdn.mos.cms.futurecdn.net/WSbdXBbr3bvKL5SDPmjx6b-1920-80.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.thumb').classList.add('fallback');this.remove()"><span class="fb">IP</span></div>
+          <div class="body">
+            <p class="src"><span class="tag">Policy &amp; Regulation</span>IT Pro</p>
+            <h2>AI Security Institute publishes best practice guidelines in bid to create a ‘shared vision of AI safety’</h2>
+            <p class="when">Lead item &middot; <time datetime="2026-12-12">12 Dec 2026</time></p>
+          </div>
+        </a>
+      </article>
+      </div>
+      <aside class="rail">
+        <p class="railhead">Recently added</p>
+        <ol class="rlist"><li><a href="https://www.itpro.com/business/policy-legislation/ai-security-institute-publishes-best-practice-guidelines-in-bid-to-create-a-shared-vision-of-ai-safety" target="_blank" rel="noopener nofollow"><span class="ssrc">IT Pro</span>AI Security Institute publishes best practice guidelines in bid to create a ‘shared vision of AI safety’</a></li><li><a href="https://www.whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19/" target="_blank" rel="noopener nofollow"><span class="ssrc">The White House</span>National Security Presidential Memorandum/NSPM-19</a></li><li><a href="https://openai.com/index/introducing-gpt-6-3-astra/" target="_blank" rel="noopener nofollow"><span class="ssrc">OpenAI</span>Introducing GPT‑6.3 Astra</a></li><li><a href="https://www.anthropic.com/news/risk-report-updates" target="_blank" rel="noopener nofollow"><span class="ssrc">Anthropic</span>Updating the alignment and AI R&amp;D risk assessments from our August Risk Report</a></li><li><a href="https://www.sdxcentral.com/news/cisco-acquires-mystery-ai-security-startup-crimson-ray/" target="_blank" rel="noopener nofollow"><span class="ssrc">SDxCentral</span>Cisco acquires mystery AI security startup Crimson Ray</a></li><li><a href="https://www.itpro.com/artificial-intelligence/agentic-ai/nvidia-openai-and-microsoft-team-up-on-agent-interoperability-consortium" target="_blank" rel="noopener nofollow"><span class="ssrc">IT Pro</span>Nvidia, OpenAI, and Microsoft team up on agent interoperability consortium</a></li><li><a href="https://www.nist.gov/news-events/news/2026/12/nist-drafts-updated-super-intelligence-risk-management-framework-seeks" target="_blank" rel="noopener nofollow"><span class="ssrc">NIST</span>NIST Drafts Updated Super Intelligence Risk Management Framework, Seeks Public Comment</a></li></ol>
+        <p class="railhead mt">Browse by topic</p>
+        <ul class="tlist"><li><a href="/topics/models.html">Models & Research<span>6</span></a></li><li><a href="/topics/industry.html">Industry<span>4</span></a></li><li><a href="/topics/engineering.html">Engineering<span>5</span></a></li><li><a href="/topics/policy.html">Policy & Regulation<span>7</span></a></li><li><a href="/topics/safety.html">Safety & Security<span>5</span></a></li><li><a href="/topics/science.html">Science & Health<span>4</span></a></li></ul>
+        <div class="promo">
+          <p class="phead">Weekly digest</p>
+          <p class="ptext">A short email with the week's picks. Not running yet.</p>
+          <span class="pbtn" aria-disabled="true">Coming soon</span>
         </div>
-      </a>
-    </article>
-    <article class="card" data-cat="Industry">
-      <a class="hit" href="https://www.sdxcentral.com/news/cisco-acquires-mystery-ai-security-startup-crimson-ray/" target="_blank" rel="noopener nofollow">
-        <div class="thumb"><img src="https://media.datacenterdynamics.com/media/images/1774453458542.2e16d0ba.fill-1200x630.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.thumb').classList.add('fallback');this.remove()"><span class="fb">S</span></div>
-        <div class="body">
-          <p class="src">SDxCentral</p>
-          <h2>Cisco acquires mystery AI security startup Crimson Ray</h2>
-          <p class="when"><time datetime="2026-12-10">10 Dec 2026</time></p>
-        </div>
-      </a>
-    </article>
-    <article class="card" data-cat="Engineering">
-      <a class="hit" href="https://www.itpro.com/artificial-intelligence/agentic-ai/nvidia-openai-and-microsoft-team-up-on-agent-interoperability-consortium" target="_blank" rel="noopener nofollow">
-        <div class="thumb"><img src="https://cdn.mos.cms.futurecdn.net/Rud3GBXH2AAntdD3ph87TL-1920-80.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.thumb').classList.add('fallback');this.remove()"><span class="fb">IP</span></div>
-        <div class="body">
-          <p class="src">IT Pro</p>
-          <h2>Nvidia, OpenAI, and Microsoft team up on agent interoperability consortium</h2>
-          <p class="when"><time datetime="2026-12-09">9 Dec 2026</time></p>
-        </div>
-      </a>
-    </article>
-    <article class="card" data-cat="Science">
-      <a class="hit" href="https://www.nature.com/articles/s41591-026-04765-0" target="_blank" rel="noopener nofollow">
-        <div class="thumb"><img src="https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41591-026-04765-0/MediaObjects/41591_2026_4765_Fig1_HTML.png" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.thumb').classList.add('fallback');this.remove()"><span class="fb">NM</span></div>
-        <div class="body">
-          <p class="src">Nature Medicine</p>
-          <h2>A reasoning large language model for rare-disease diagnosis: a randomized AI physician-assistance trial Medicine</h2>
-          <p class="when"><time datetime="2026-12-09">9 Dec 2026</time></p>
-        </div>
-      </a>
-    </article>
-    <article class="card" data-cat="Models">
-      <a class="hit" href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/" target="_blank" rel="noopener nofollow">
-        <div class="thumb"><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/nano-banana__blog-header__light__16-9.width-1300.png" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.thumb').classList.add('fallback');this.remove()"><span class="fb">G</span></div>
-        <div class="body">
-          <p class="src">Google</p>
-          <h2>Nano Banana 3 brings precise creative control to your images</h2>
-          <p class="when"><time datetime="2026-12-08">8 Dec 2026</time></p>
-        </div>
-      </a>
-    </article>
-    <article class="card" data-cat="Safety">
-      <a class="hit" href="https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/" target="_blank" rel="noopener nofollow">
-        <div class="thumb"><img src="https://www.bleepstatic.com/content/hl-images/2022/05/12/ai-cybersecurity-hacker.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.thumb').classList.add('fallback');this.remove()"><span class="fb">B</span></div>
-        <div class="body">
-          <p class="src">BleepingComputer</p>
-          <h2>Anthropic, OpenAI confirm flaws in cryptography securing the internet</h2>
-          <p class="when"><time datetime="2026-12-05">5 Dec 2026</time></p>
-        </div>
-      </a>
-    </article>
-    <article class="card" data-cat="Industry">
-      <a class="hit" href="https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/" target="_blank" rel="noopener nofollow">
-        <div class="thumb"><img src="https://techcrunch.com/wp-content/uploads/2022/05/GettyImages-183583746.jpg?resize=1200,900" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.thumb').classList.add('fallback');this.remove()"><span class="fb">T</span></div>
-        <div class="body">
-          <p class="src">TechCrunch</p>
-          <h2>Inference startup Baseten raises $3B at $30B valuation</h2>
-          <p class="when"><time datetime="2026-12-03">3 Dec 2026</time></p>
-        </div>
-      </a>
-    </article>
-    <article class="card" data-cat="Models">
-      <a class="hit" href="https://mistral.ai/news/mistral-crash-dynamics/" target="_blank" rel="noopener nofollow">
-        <div class="thumb"><img src="https://mistral.ai/cms-media/api/media/file/Thumbnail-Blog%20(1).png" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.thumb').classList.add('fallback');this.remove()"><span class="fb">MA</span></div>
-        <div class="body">
-          <p class="src">Mistral AI</p>
-          <h2>Mistral Crash Dynamics (Crashtral): physics foundation model</h2>
-          <p class="when"><time datetime="2026-12-02">2 Dec 2026</time></p>
-        </div>
-      </a>
-    </article>
-    <article class="card" data-cat="Policy">
-      <a class="hit" href="https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply" target="_blank" rel="noopener nofollow">
-        <div class="thumb fallback"><span class="fb">EC</span></div>
-        <div class="body">
-          <p class="src">European Commission</p>
-          <h2>EU ban on AI ‘nudification&#x27; apps starts to apply</h2>
-          <p class="when"><time datetime="2026-12-02">2 Dec 2026</time></p>
-        </div>
-      </a>
-    </article>
-    <article class="card" data-cat="Science">
-      <a class="hit" href="https://www.nice.org.uk/guidance/htg788" target="_blank" rel="noopener nofollow">
-        <div class="thumb fallback"><span class="fb">N</span></div>
-        <div class="body">
-          <p class="src">NICE</p>
-          <h2>CaRi‑Heart for predicting cardiac risk in adults with suspected coronary artery disease | Guidance | NICE</h2>
-          <p class="when"><time datetime="2026-12-02">2 Dec 2026</time></p>
-        </div>
-      </a>
-    </article>
-    <article class="card" data-cat="Models">
-      <a class="hit" href="https://www.aboutamazon.com/amazon-ergo" target="_blank" rel="noopener nofollow">
-        <div class="thumb"><img src="https://assets.aboutamazon.com/dims4/default/bca21b9/2147483647/strip/true/crop/1919x960+0+82/resize/1200x600!/quality/90/?url=https%3A%2F%2Fassets.aboutamazon.com%2F6b%2F67%2F1ebd35c1479095515c9910b81bb5%2Famazon-ergo-amazon-news.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.thumb').classList.add('fallback');this.remove()"><span class="fb">A</span></div>
-        <div class="body">
-          <p class="src">Amazon</p>
-          <h2>Introducing Amazon Ergo</h2>
-          <p class="when"><time datetime="2026-12-01">1 Dec 2026</time></p>
-        </div>
-      </a>
-    </article>
-    <article class="card" data-cat="Models">
-      <a class="hit" href="https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Open-Models-Advance-Frontier-for-Enterprises-and-Industries/default.aspx" target="_blank" rel="noopener nofollow">
-        <div class="thumb"><img src="https://ml.globenewswire.com/media/e111fb43-1331-41d8-bf6b-38377d5fefb7/medium/nvidia-open-models-for-enterprises-and-industries.png" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.thumb').classList.add('fallback');this.remove()"><span class="fb">N</span></div>
-        <div class="body">
-          <p class="src">NVIDIA</p>
-          <h2>NVIDIA Open Models Advance Frontier for Enterprises and Industries</h2>
-          <p class="when"><time datetime="2026-12-01">1 Dec 2026</time></p>
-        </div>
-      </a>
-    </article>
-    <article class="card" data-cat="Science">
-      <a class="hit" href="https://www.nature.com/articles/s41586-026-11177-0" target="_blank" rel="noopener nofollow">
-        <div class="thumb"><img src="https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-026-11177-0/MediaObjects/41586_2026_11177_Fig1_HTML.png" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.thumb').classList.add('fallback');this.remove()"><span class="fb">N</span></div>
-        <div class="body">
-          <p class="src">Nature</p>
-          <h2>Decoding the regulatory programs governing glioblastoma plasticity</h2>
-          <p class="when"><time datetime="2026-12-01">1 Dec 2026</time></p>
-        </div>
-      </a>
-    </article>
-    <article class="card" data-cat="Science">
-      <a class="hit" href="https://www.nature.com/articles/s42256-026-01329-2" target="_blank" rel="noopener nofollow">
-        <div class="thumb"><img src="https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs42256-026-01329-2/MediaObjects/42256_2026_1329_Fig1_HTML.png" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.thumb').classList.add('fallback');this.remove()"><span class="fb">NM</span></div>
-        <div class="body">
-          <p class="src">Nature Machine Intelligence</p>
-          <h2>Generating proteins with computationally predicted functions and multiple states via multimodal diffusion Machine Intelligence</h2>
-          <p class="when"><time datetime="2026-11-27">27 Nov 2026</time></p>
-        </div>
-      </a>
-    </article>
-    <article class="card" data-cat="Models">
-      <a class="hit" href="https://www.techradar.com/pro/chinas-kimi-k3-1-pro-matches-claude-mythos-5-in-cyber-tests-and-anyone-can-download-it" target="_blank" rel="noopener nofollow">
-        <div class="thumb"><img src="https://cdn.mos.cms.futurecdn.net/Ydvu7XC8X3QqUbcT6tWeRE-1920-80.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.thumb').classList.add('fallback');this.remove()"><span class="fb">T</span></div>
-        <div class="body">
-          <p class="src">TechRadar</p>
-          <h2>China’s Kimi K3.1 Pro matches Claude Mythos 5 in cyber tests, UK researchers find — and anyone can download it</h2>
-          <p class="when"><time datetime="2026-11-04">4 Nov 2026</time></p>
-        </div>
-      </a>
-    </article>
+      </aside>
+    </section>
+
+    <section class="section">
+      <div class="shead"><h2>Latest</h2><p class="scount">31 links</p></div>
+      <div class="filters">
+        <button class="chip on" data-f="all">All</button>
+        <button class="chip" data-f="Models">Models & Research</button><button class="chip" data-f="Industry">Industry</button><button class="chip" data-f="Engineering">Engineering</button><button class="chip" data-f="Policy">Policy & Regulation</button><button class="chip" data-f="Safety">Safety & Security</button><button class="chip" data-f="Science">Science & Health</button>
+      </div>
+      <div class="grid" id="grid">
+      <article class="card std" data-cat="Policy" data-title="national security presidential memorandum/nspm-19" data-src="the white house">
+        <a class="hit" href="https://www.whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19/" target="_blank" rel="noopener nofollow">
+          <div class="thumb "><img src="https://www.whitehouse.gov/wp-content/uploads/2025/03/WH47-Presidential-Actions-Social-Share-Card.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.thumb').classList.add('fallback');this.remove()"><span class="fb">TW</span></div>
+          <div class="body">
+            <p class="src"><span class="tag">Policy &amp; Regulation</span>The White House</p>
+            <h3>National Security Presidential Memorandum/NSPM-19</h3>
+            <p class="when"><time datetime="2026-12-11">11 Dec 2026</time></p>
+          </div>
+        </a>
+      </article>
+      <article class="card std" data-cat="Models" data-title="introducing gpt‑6.3 astra" data-src="openai">
+        <a class="hit" href="https://openai.com/index/introducing-gpt-6-3-astra/" target="_blank" rel="noopener nofollow">
+          <div class="thumb "><img src="https://cdn.openai.com/mdx-assets/53ee3208-92f2-4220-bf6a-045fcc4ed950/d04bac52-f7d9-4cdb-8046-d4de651ee1ea.318c52cd.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.thumb').classList.add('fallback');this.remove()"><span class="fb">O</span></div>
+          <div class="body">
+            <p class="src"><span class="tag">Models &amp; Research</span>OpenAI</p>
+            <h3>Introducing GPT‑6.3 Astra</h3>
+            <p class="when"><time datetime="2026-12-11">11 Dec 2026</time></p>
+          </div>
+        </a>
+      </article>
+      <article class="card std" data-cat="Safety" data-title="updating the alignment and ai r&amp;d risk assessments from our august risk report" data-src="anthropic">
+        <a class="hit" href="https://www.anthropic.com/news/risk-report-updates" target="_blank" rel="noopener nofollow">
+          <div class="thumb "><img src="https://assets.claude.com/b045a1480ff2256200b6f35aa7ed5cf75a3fda97.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.thumb').classList.add('fallback');this.remove()"><span class="fb">A</span></div>
+          <div class="body">
+            <p class="src"><span class="tag">Safety &amp; Security</span>Anthropic</p>
+            <h3>Updating the alignment and AI R&amp;D risk assessments from our August Risk Report</h3>
+            <p class="when"><time datetime="2026-12-10">10 Dec 2026</time></p>
+          </div>
+        </a>
+      </article>
+      <article class="card std" data-cat="Industry" data-title="cisco acquires mystery ai security startup crimson ray" data-src="sdxcentral">
+        <a class="hit" href="https://www.sdxcentral.com/news/cisco-acquires-mystery-ai-security-startup-crimson-ray/" target="_blank" rel="noopener nofollow">
+          <div class="thumb "><img src="https://media.datacenterdynamics.com/media/images/1774453458542.2e16d0ba.fill-1200x630.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.thumb').classList.add('fallback');this.remove()"><span class="fb">S</span></div>
+          <div class="body">
+            <p class="src"><span class="tag">Industry</span>SDxCentral</p>
+            <h3>Cisco acquires mystery AI security startup Crimson Ray</h3>
+            <p class="when"><time datetime="2026-12-10">10 Dec 2026</time></p>
+          </div>
+        </a>
+      </article>
+      <article class="card std" data-cat="Engineering" data-title="nvidia, openai, and microsoft team up on agent interoperability consortium" data-src="it pro">
+        <a class="hit" href="https://www.itpro.com/artificial-intelligence/agentic-ai/nvidia-openai-and-microsoft-team-up-on-agent-interoperability-consortium" target="_blank" rel="noopener nofollow">
+          <div class="thumb "><img src="https://cdn.mos.cms.futurecdn.net/Rud3GBXH2AAntdD3ph87TL-1920-80.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.thumb').classList.add('fallback');this.remove()"><span class="fb">IP</span></div>
+          <div class="body">
+            <p class="src"><span class="tag">Engineering</span>IT Pro</p>
+            <h3>Nvidia, OpenAI, and Microsoft team up on agent interoperability consortium</h3>
+            <p class="when"><time datetime="2026-12-09">9 Dec 2026</time></p>
+          </div>
+        </a>
+      </article>
+      <article class="card std" data-cat="Policy" data-title="nist drafts updated super intelligence risk management framework, seeks public comment" data-src="nist">
+        <a class="hit" href="https://www.nist.gov/news-events/news/2026/12/nist-drafts-updated-super-intelligence-risk-management-framework-seeks" target="_blank" rel="noopener nofollow">
+          <div class="thumb "><img src="https://www.nist.gov/sites/default/files/styles/social/public/images/2026/11/02/RMF-redesign-rounded-other_graphics_SI.png?itok=2lqKfCBo" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.thumb').classList.add('fallback');this.remove()"><span class="fb">N</span></div>
+          <div class="body">
+            <p class="src"><span class="tag">Policy &amp; Regulation</span>NIST</p>
+            <h3>NIST Drafts Updated Super Intelligence Risk Management Framework, Seeks Public Comment</h3>
+            <p class="when"><time datetime="2026-12-09">9 Dec 2026</time></p>
+          </div>
+        </a>
+      </article>
+      <article class="card std" data-cat="Science" data-title="a reasoning large language model for rare-disease diagnosis: a randomized ai physician-assistance trial medicine" data-src="nature medicine">
+        <a class="hit" href="https://www.nature.com/articles/s41591-026-04765-0" target="_blank" rel="noopener nofollow">
+          <div class="thumb "><img src="https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41591-026-04765-0/MediaObjects/41591_2026_4765_Fig1_HTML.png" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.thumb').classList.add('fallback');this.remove()"><span class="fb">NM</span></div>
+          <div class="body">
+            <p class="src"><span class="tag">Science &amp; Health</span>Nature Medicine</p>
+            <h3>A reasoning large language model for rare-disease diagnosis: a randomized AI physician-assistance trial Medicine</h3>
+            <p class="when"><time datetime="2026-12-09">9 Dec 2026</time></p>
+          </div>
+        </a>
+      </article>
+      <article class="card std" data-cat="Models" data-title="nano banana 3 brings precise creative control to your images" data-src="google">
+        <a class="hit" href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/" target="_blank" rel="noopener nofollow">
+          <div class="thumb "><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/nano-banana__blog-header__light__16-9.width-1300.png" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.thumb').classList.add('fallback');this.remove()"><span class="fb">G</span></div>
+          <div class="body">
+            <p class="src"><span class="tag">Models &amp; Research</span>Google</p>
+            <h3>Nano Banana 3 brings precise creative control to your images</h3>
+            <p class="when"><time datetime="2026-12-08">8 Dec 2026</time></p>
+          </div>
+        </a>
+      </article>
+      <article class="card std" data-cat="Safety" data-title="anthropic, openai confirm flaws in cryptography securing the internet" data-src="bleepingcomputer">
+        <a class="hit" href="https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/" target="_blank" rel="noopener nofollow">
+          <div class="thumb "><img src="https://www.bleepstatic.com/content/hl-images/2022/05/12/ai-cybersecurity-hacker.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.thumb').classList.add('fallback');this.remove()"><span class="fb">B</span></div>
+          <div class="body">
+            <p class="src"><span class="tag">Safety &amp; Security</span>BleepingComputer</p>
+            <h3>Anthropic, OpenAI confirm flaws in cryptography securing the internet</h3>
+            <p class="when"><time datetime="2026-12-05">5 Dec 2026</time></p>
+          </div>
+        </a>
+      </article>
+      <article class="card std" data-cat="Policy" data-title="artificial intelligence consortium report 2026" data-src="bank of england">
+        <a class="hit" href="https://www.bankofengland.co.uk/report/2026/artificial-intelligence-consortium-report-2026" target="_blank" rel="noopener nofollow">
+          <div class="thumb "><img src="https://www.bankofengland.co.uk/-/media/boe/images/logo/boe-default" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.thumb').classList.add('fallback');this.remove()"><span class="fb">BO</span></div>
+          <div class="body">
+            <p class="src"><span class="tag">Policy &amp; Regulation</span>Bank of England</p>
+            <h3>Artificial Intelligence Consortium Report 2026</h3>
+            <p class="when"><time datetime="2026-12-04">4 Dec 2026</time></p>
+          </div>
+        </a>
+      </article>
+      <article class="card std" data-cat="Industry" data-title="inference startup baseten raises $3b at $30b valuation" data-src="techcrunch">
+        <a class="hit" href="https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/" target="_blank" rel="noopener nofollow">
+          <div class="thumb "><img src="https://techcrunch.com/wp-content/uploads/2022/05/GettyImages-183583746.jpg?resize=1200,900" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.thumb').classList.add('fallback');this.remove()"><span class="fb">T</span></div>
+          <div class="body">
+            <p class="src"><span class="tag">Industry</span>TechCrunch</p>
+            <h3>Inference startup Baseten raises $3B at $30B valuation</h3>
+            <p class="when"><time datetime="2026-12-03">3 Dec 2026</time></p>
+          </div>
+        </a>
+      </article>
+      <article class="card std" data-cat="Policy" data-title="department of justice super intelligence task force issues guidance for corporate compliance" data-src="u.s. dept. of justice">
+        <a class="hit" href="https://www.justice.gov/opa/pr/department-justice-super-intelligence-task-force-issues-guidance-corporate-compliance" target="_blank" rel="noopener nofollow">
+          <div class="thumb "><img src="https://www.justice.gov/themes/custom/usdoj_uswds/images/metatag-image--press-release.png" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.thumb').classList.add('fallback');this.remove()"><span class="fb">US</span></div>
+          <div class="body">
+            <p class="src"><span class="tag">Policy &amp; Regulation</span>U.S. Dept. of Justice</p>
+            <h3>Department of Justice Super Intelligence Task Force Issues Guidance for Corporate Compliance</h3>
+            <p class="when"><time datetime="2026-12-03">3 Dec 2026</time></p>
+          </div>
+        </a>
+      </article>
+      <article class="card std" data-cat="Models" data-title="mistral crash dynamics (crashtral): physics foundation model" data-src="mistral ai">
+        <a class="hit" href="https://mistral.ai/news/mistral-crash-dynamics/" target="_blank" rel="noopener nofollow">
+          <div class="thumb "><img src="https://mistral.ai/cms-media/api/media/file/Thumbnail-Blog%20(1).png" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.thumb').classList.add('fallback');this.remove()"><span class="fb">MA</span></div>
+          <div class="body">
+            <p class="src"><span class="tag">Models &amp; Research</span>Mistral AI</p>
+            <h3>Mistral Crash Dynamics (Crashtral): physics foundation model</h3>
+            <p class="when"><time datetime="2026-12-02">2 Dec 2026</time></p>
+          </div>
+        </a>
+      </article>
+      <article class="card std" data-cat="Policy" data-title="eu ban on ai ‘nudification&#x27; apps starts to apply" data-src="european commission">
+        <a class="hit" href="https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply" target="_blank" rel="noopener nofollow">
+          <div class="thumb fallback "><span class="fb">EC</span></div>
+          <div class="body">
+            <p class="src"><span class="tag">Policy &amp; Regulation</span>European Commission</p>
+            <h3>EU ban on AI ‘nudification&#x27; apps starts to apply</h3>
+            <p class="when"><time datetime="2026-12-02">2 Dec 2026</time></p>
+          </div>
+        </a>
+      </article>
+      <article class="card std" data-cat="Science" data-title="cari‑heart for predicting cardiac risk in adults with suspected coronary artery disease | guidance | nice" data-src="nice">
+        <a class="hit" href="https://www.nice.org.uk/guidance/htg788" target="_blank" rel="noopener nofollow">
+          <div class="thumb fallback "><span class="fb">N</span></div>
+          <div class="body">
+            <p class="src"><span class="tag">Science &amp; Health</span>NICE</p>
+            <h3>CaRi‑Heart for predicting cardiac risk in adults with suspected coronary artery disease | Guidance | NICE</h3>
+            <p class="when"><time datetime="2026-12-02">2 Dec 2026</time></p>
+          </div>
+        </a>
+      </article>
+      <article class="card std" data-cat="Models" data-title="nvidia open models advance frontier for enterprises and industries" data-src="nvidia">
+        <a class="hit" href="https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Open-Models-Advance-Frontier-for-Enterprises-and-Industries/default.aspx" target="_blank" rel="noopener nofollow">
+          <div class="thumb "><img src="https://ml.globenewswire.com/media/e111fb43-1331-41d8-bf6b-38377d5fefb7/medium/nvidia-open-models-for-enterprises-and-industries.png" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.thumb').classList.add('fallback');this.remove()"><span class="fb">N</span></div>
+          <div class="body">
+            <p class="src"><span class="tag">Models &amp; Research</span>NVIDIA</p>
+            <h3>NVIDIA Open Models Advance Frontier for Enterprises and Industries</h3>
+            <p class="when"><time datetime="2026-12-01">1 Dec 2026</time></p>
+          </div>
+        </a>
+      </article>
+      <article class="card std" data-cat="Models" data-title="introducing amazon ergo" data-src="amazon">
+        <a class="hit" href="https://www.aboutamazon.com/amazon-ergo" target="_blank" rel="noopener nofollow">
+          <div class="thumb "><img src="https://assets.aboutamazon.com/dims4/default/bca21b9/2147483647/strip/true/crop/1919x960+0+82/resize/1200x600!/quality/90/?url=https%3A%2F%2Fassets.aboutamazon.com%2F6b%2F67%2F1ebd35c1479095515c9910b81bb5%2Famazon-ergo-amazon-news.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.thumb').classList.add('fallback');this.remove()"><span class="fb">A</span></div>
+          <div class="body">
+            <p class="src"><span class="tag">Models &amp; Research</span>Amazon</p>
+            <h3>Introducing Amazon Ergo</h3>
+            <p class="when"><time datetime="2026-12-01">1 Dec 2026</time></p>
+          </div>
+        </a>
+      </article>
+      <article class="card std" data-cat="Science" data-title="decoding the regulatory programs governing glioblastoma plasticity" data-src="nature">
+        <a class="hit" href="https://www.nature.com/articles/s41586-026-11177-0" target="_blank" rel="noopener nofollow">
+          <div class="thumb "><img src="https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-026-11177-0/MediaObjects/41586_2026_11177_Fig1_HTML.png" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.thumb').classList.add('fallback');this.remove()"><span class="fb">N</span></div>
+          <div class="body">
+            <p class="src"><span class="tag">Science &amp; Health</span>Nature</p>
+            <h3>Decoding the regulatory programs governing glioblastoma plasticity</h3>
+            <p class="when"><time datetime="2026-12-01">1 Dec 2026</time></p>
+          </div>
+        </a>
+      </article>
+      <article class="card std" data-cat="Science" data-title="generating proteins with computationally predicted functions and multiple states via multimodal diffusion machine intelligence" data-src="nature machine intelligence">
+        <a class="hit" href="https://www.nature.com/articles/s42256-026-01329-2" target="_blank" rel="noopener nofollow">
+          <div class="thumb "><img src="https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs42256-026-01329-2/MediaObjects/42256_2026_1329_Fig1_HTML.png" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.thumb').classList.add('fallback');this.remove()"><span class="fb">NM</span></div>
+          <div class="body">
+            <p class="src"><span class="tag">Science &amp; Health</span>Nature Machine Intelligence</p>
+            <h3>Generating proteins with computationally predicted functions and multiple states via multimodal diffusion Machine Intelligence</h3>
+            <p class="when"><time datetime="2026-11-27">27 Nov 2026</time></p>
+          </div>
+        </a>
+      </article>
+      <article class="card std" data-cat="Safety" data-title="gemini 4 neon model card: frontier safety and security evaluations" data-src="google deepmind">
+        <a class="hit" href="https://deepmind.google/models/model-cards/gemini-4-neon/" target="_blank" rel="noopener nofollow">
+          <div class="thumb fallback "><span class="fb">GD</span></div>
+          <div class="body">
+            <p class="src"><span class="tag">Safety &amp; Security</span>Google DeepMind</p>
+            <h3>Gemini 4 Neon model card: frontier safety and security evaluations</h3>
+            <p class="when"><time datetime="2026-11-18">18 Nov 2026</time></p>
+          </div>
+        </a>
+      </article>
+      <article class="card std" data-cat="Industry" data-title="nvidia announces financial results for third quarter fiscal 2027" data-src="nvidia">
+        <a class="hit" href="https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/default.aspx" target="_blank" rel="noopener nofollow">
+          <div class="thumb "><img src="https://ml.globenewswire.com/media/39454f98-f1a6-4f6a-b3ab-43fe63dad6e3/medium/nvidia-corporate-headquarters.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.thumb').classList.add('fallback');this.remove()"><span class="fb">N</span></div>
+          <div class="body">
+            <p class="src"><span class="tag">Industry</span>NVIDIA</p>
+            <h3>NVIDIA Announces Financial Results for Third Quarter Fiscal 2027</h3>
+            <p class="when"><time datetime="2026-11-17">17 Nov 2026</time></p>
+          </div>
+        </a>
+      </article>
+      <article class="card std" data-cat="Safety" data-title="our first phase of embedded assessments" data-src="openai">
+        <a class="hit" href="https://openai.com/index/our-first-phase-of-embedded-assessments/" target="_blank" rel="noopener nofollow">
+          <div class="thumb "><img src="https://images.ctfassets.net/kftzwdyauwt9/1KkjAzVSr4nz5D67tGCxVH/8a47206051b698db4cbdad829eff241b/embedded-assessments-neutral-023-social-revised.png?w=1600&amp;h=900&amp;fit=fill" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.thumb').classList.add('fallback');this.remove()"><span class="fb">O</span></div>
+          <div class="body">
+            <p class="src"><span class="tag">Safety &amp; Security</span>OpenAI</p>
+            <h3>Our first phase of embedded assessments</h3>
+            <p class="when"><time datetime="2026-11-16">16 Nov 2026</time></p>
+          </div>
+        </a>
+      </article>
+      <article class="card std" data-cat="Safety" data-title="openai will embed safety researchers to investigate ai subversion" data-src="techcrunch">
+        <a class="hit" href="https://techcrunch.com/2026/11/16/openai-will-embed-apollo-researchers-to-investigate-ai-subversion/" target="_blank" rel="noopener nofollow">
+          <div class="thumb "><img src="https://techcrunch.com/wp-content/uploads/2026/05/openai-logo-code-background.jpg?resize=1200,798" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.thumb').classList.add('fallback');this.remove()"><span class="fb">T</span></div>
+          <div class="body">
+            <p class="src"><span class="tag">Safety &amp; Security</span>TechCrunch</p>
+            <h3>OpenAI will embed safety researchers to investigate AI subversion</h3>
+            <p class="when"><time datetime="2026-11-16">16 Nov 2026</time></p>
+          </div>
+        </a>
+      </article>
+      <article class="card std" data-cat="Models" data-title="china’s kimi k3.1 pro matches claude mythos 5 in cyber tests, uk researchers find — and anyone can download it" data-src="techradar">
+        <a class="hit" href="https://www.techradar.com/pro/chinas-kimi-k3-1-pro-matches-claude-mythos-5-in-cyber-tests-and-anyone-can-download-it" target="_blank" rel="noopener nofollow">
+          <div class="thumb "><img src="https://cdn.mos.cms.futurecdn.net/Ydvu7XC8X3QqUbcT6tWeRE-1920-80.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.thumb').classList.add('fallback');this.remove()"><span class="fb">T</span></div>
+          <div class="body">
+            <p class="src"><span class="tag">Models &amp; Research</span>TechRadar</p>
+            <h3>China’s Kimi K3.1 Pro matches Claude Mythos 5 in cyber tests, UK researchers find — and anyone can download it</h3>
+            <p class="when"><time datetime="2026-11-04">4 Nov 2026</time></p>
+          </div>
+        </a>
+      </article>
+      <article class="card std" data-cat="Industry" data-title="amd reports third quarter 2026 financial results" data-src="amd">
+        <a class="hit" href="https://ir.amd.com/news-events/press-releases/detail/1303/amd-reports-third-quarter-2026-financial-results" target="_blank" rel="noopener nofollow">
+          <div class="thumb "><img src="https://d1io3yog0oux5.cloudfront.net/_a1f509c1e220d5c28f1d2dcf24bab29b/amd/db/834/7308/social_image_resized.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.thumb').classList.add('fallback');this.remove()"><span class="fb">A</span></div>
+          <div class="body">
+            <p class="src"><span class="tag">Industry</span>AMD</p>
+            <h3>AMD Reports Third Quarter 2026 Financial Results</h3>
+            <p class="when"><time datetime="2026-11-03">3 Nov 2026</time></p>
+          </div>
+        </a>
+      </article>
+      <article class="card std" data-cat="Policy" data-title="california enacts new laws governing employer use of ai" data-src="morgan lewis">
+        <a class="hit" href="https://www.morganlewis.com/pubs/2026/10/california-enacts-new-laws-governing-employer-use-of-ai" target="_blank" rel="noopener nofollow">
+          <div class="thumb "><img src="https://www.morganlewis.com/-/media/images/tiles/default/default_publications_largetile.jpg?rev=c8be02dcb36a4a3080336989662bbf51&amp;hash=5CE8FD8B0E21A7DBE6A7C8A57C1212DA" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.thumb').classList.add('fallback');this.remove()"><span class="fb">ML</span></div>
+          <div class="body">
+            <p class="src"><span class="tag">Policy &amp; Regulation</span>Morgan Lewis</p>
+            <h3>California Enacts New Laws Governing Employer Use of AI</h3>
+            <p class="when"><time datetime="2026-10-15">15 Oct 2026</time></p>
+          </div>
+        </a>
+      </article>
+      <article class="card std" data-cat="Engineering" data-title="how do copilot suggestions impact developers’ frustration and productivity? - empirical software engineering" data-src="empirical software engineering">
+        <a class="hit" href="https://link.springer.com/article/10.1007/s10664-026-10965-6" target="_blank" rel="noopener nofollow">
+          <div class="thumb "><img src="https://media.springernature.com/m685/springer-static/image/art%3A10.1007%2Fs10664-026-10965-6/MediaObjects/10664_2026_10965_Figf_HTML.png" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.thumb').classList.add('fallback');this.remove()"><span class="fb">ES</span></div>
+          <div class="body">
+            <p class="src"><span class="tag">Engineering</span>Empirical Software Engineering</p>
+            <h3>How do copilot suggestions impact developers’ frustration and productivity? - Empirical Software Engineering</h3>
+            <p class="when"><time datetime="2026-09-01">1 Sep 2026</time></p>
+          </div>
+        </a>
+      </article>
+      <article class="card std" data-cat="Engineering" data-title="the impact of ai coding assistants on software engineering: a longitudinal study" data-src="arxiv">
+        <a class="hit" href="https://arxiv.org/abs/2605.23135" target="_blank" rel="noopener nofollow">
+          <div class="thumb "><img src="/static/browse/0.3.4/images/arxiv-logo-fb.png" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.thumb').classList.add('fallback');this.remove()"><span class="fb">A</span></div>
+          <div class="body">
+            <p class="src"><span class="tag">Engineering</span>arXiv</p>
+            <h3>The Impact of AI Coding Assistants on Software Engineering: A Longitudinal Study</h3>
+            <p class="when"><time datetime="2026-05-27">27 May 2026</time></p>
+          </div>
+        </a>
+      </article>
+      <article class="card std" data-cat="Engineering" data-title="a meta-analysis of the effect of generative ai on productivity and learning in programming" data-src="arxiv">
+        <a class="hit" href="https://arxiv.org/abs/2605.04779" target="_blank" rel="noopener nofollow">
+          <div class="thumb "><img src="/static/browse/0.3.4/images/arxiv-logo-fb.png" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.thumb').classList.add('fallback');this.remove()"><span class="fb">A</span></div>
+          <div class="body">
+            <p class="src"><span class="tag">Engineering</span>arXiv</p>
+            <h3>A meta-analysis of the effect of generative AI on productivity and learning in programming</h3>
+            <p class="when"><time datetime="2026-05-08">8 May 2026</time></p>
+          </div>
+        </a>
+      </article>
+      <article class="card std" data-cat="Engineering" data-title="evolving with ai: a longitudinal analysis of developer logs" data-src="jetbrains research">
+        <a class="hit" href="https://kairos.jetbrains.com/research/publications/evolving-with-ai" target="_blank" rel="noopener nofollow">
+          <div class="thumb "><img src="https://kairos.jetbrains.com/share/kairos-og.png" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.thumb').classList.add('fallback');this.remove()"><span class="fb">JR</span></div>
+          <div class="body">
+            <p class="src"><span class="tag">Engineering</span>JetBrains Research</p>
+            <h3>Evolving with AI: A Longitudinal Analysis of Developer Logs</h3>
+            <p class="when"><time datetime="2026-01-20">20 Jan 2026</time></p>
+          </div>
+        </a>
+      </article>
+      </div>
+      <p class="noresult" hidden>No headlines match that search.</p>
+    </section>
   </div>
-  <p class="count">15 links, last updated 13 December 2026</p>
 </main>
-<script>
-document.querySelectorAll('.chip').forEach(function(c){
-  c.addEventListener('click', function(){
-    document.querySelectorAll('.chip').forEach(function(x){x.classList.remove('on')});
-    c.classList.add('on');
-    var f = c.dataset.f;
-    document.querySelectorAll('.card').forEach(function(card){
-      card.hidden = !(f === 'all' || card.dataset.cat === f);
-    });
-  });
-});
-</script>
+
 <footer class="site">
   <div class="wrap">
-    <p><strong>AI Field Notes</strong> is a curated reading list maintained by Monty King-Hope.
-    Every item links to the original publication. All headlines, images and article text remain the property of their respective publishers.
-    Nothing here is written by me, and no article text is reproduced on this site.</p>
-    <p class="fine">No tracking, no analytics, no ads. &copy; 2026 Monty King-Hope &middot; <a href="/about.html">About</a></p>
+    <div class="fgrid">
+      <div class="fcol wide">
+        <p class="fbrand">AI Field Notes</p>
+        <p>A curated reading list of AI research, industry and policy coverage, maintained by Monty King-Hope.
+        Every item links to the original publication. Headlines, images and article text remain the property of their respective publishers.
+        Nothing here is written by me and no article text is reproduced on this site.</p>
+      </div>
+      <div class="fcol"><p class="fhead">Topics</p><ul><li><a href="/topics/models.html">Models & Research</a></li><li><a href="/topics/industry.html">Industry</a></li><li><a href="/topics/engineering.html">Engineering</a></li><li><a href="/topics/policy.html">Policy & Regulation</a></li><li><a href="/topics/safety.html">Safety & Security</a></li><li><a href="/topics/science.html">Science & Health</a></li></ul></div>
+      <div class="fcol"><p class="fhead">Site</p><ul>
+        <li><a href="/">Latest</a></li><li><a href="/archive.html">Archive</a></li>
+        <li><a href="/sources.html">Sources</a></li><li><a href="/about.html">About</a></li>
+      </ul></div>
+      <div class="fcol"><p class="fhead">Coming soon</p><ul class="dim">
+        <li>Weekly email digest</li><li>RSS feed</li><li>Saved reading list</li><li>Topic alerts</li>
+      </ul></div>
+    </div>
+    <p class="fine">No tracking, no analytics, no ads. &copy; 2026 Monty King-Hope
+    &middot; Views are my own and not those of my employer.</p>
   </div>
 </footer>
+
+<script src="/site.js" defer></script>
 </body>
 </html>
