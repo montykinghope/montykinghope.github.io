@@ -81,9 +81,9 @@ main{padding-bottom:1rem}
   text-decoration:none;color:var(--fg);font-size:.875rem;line-height:1.35;font-weight:500}
 .rlist a::before{content:counter(r);color:var(--muted);font-weight:700;font-size:.8rem}
 .rlist a:hover{color:var(--accent)}
-.ssrc{display:block;grid-column:2;font-size:.67rem;font-weight:700;letter-spacing:.07em;
-  text-transform:uppercase;color:var(--accent);margin-bottom:.12rem}
-.rlist a > span.ssrc + *{grid-column:2}
+.ssrc{grid-column:2;font-size:.67rem;font-weight:700;letter-spacing:.07em;
+  text-transform:uppercase;color:var(--accent);margin-bottom:.1rem}
+.rtitle{grid-column:2}
 .tlist{list-style:none;margin:0;padding:0}
 .tlist a{display:flex;justify-content:space-between;align-items:center;padding:.5rem 0;
   border-bottom:1px solid var(--rule);text-decoration:none;color:var(--fg);font-size:.875rem;font-weight:500}
