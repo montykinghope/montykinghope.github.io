@@ -144,6 +144,8 @@ main{padding-bottom:1rem}
 .lead .body{padding:1.25rem 1.4rem 1.4rem}
 .lead h2{margin:0 0 .9rem;font-size:clamp(1.35rem,2.6vw,1.95rem);line-height:1.17;font-weight:730}
 .herolead.solo{margin-bottom:1.5rem}
+.subrow{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem;margin-top:1.5rem}
+@media (max-width:760px){.subrow{grid-template-columns:1fr;gap:1.1rem}}
 .noresult{margin:2rem 0 0;color:var(--muted);font-size:.9rem;text-align:center}
 
 /* ---------- sources page ---------- */
